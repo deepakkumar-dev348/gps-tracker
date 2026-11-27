@@ -10,10 +10,6 @@ Three separate folders:
 
 ## Logins (different apps & credentials)
 
-| App | URL | Email | Password |
-|-----|-----|-------|----------|
-| **Admin** | http://localhost:5174 | `admin@gps.com` | `admin123` |
-| **User** | http://localhost:5173 | `user@gps.com` (or register) | `user123` |
 
 - Admin cannot sign in on the User app.
 - Users cannot sign in on the Admin app.
